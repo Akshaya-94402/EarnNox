@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" role="img" aria-label="EarnNox">
+  <title>EarnNox horizontal logo</title>
+  <defs>
+    <linearGradient id="en-h" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#633ac2"/>
+      <stop offset="1" stop-color="#382668"/>
+    </linearGradient>
+  </defs>
+  <!-- square icon mark -->
+  <g transform="translate(14 12)">
+    <rect width="64" height="64" rx="16" fill="url(#en-h)"/>
+    <!-- rupee stem -->
+    <path d="M22 18h20M22 27h20" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <!-- growth arrow rising from the rupee -->
+    <path d="M22 40c6 0 9-4 12-9" fill="none" stroke="#38ce93" stroke-width="5" stroke-linecap="round"/>
+    <path d="M34 24l8-3-2 9" fill="none" stroke="#38ce93" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- wordmark -->
+  <text x="96" y="59" font-family="Sora, Manrope, ui-sans-serif, system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">
+    <tspan fill="#16253c">Earn</tspan><tspan fill="#633ac2">Nox</tspan>
+  </text>
+  <text x="97" y="76" font-family="Manrope, ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.4" fill="#0c9361">DISCOVER SKILLS. EARN WITH CONFIDENCE.</text>
+</svg>
